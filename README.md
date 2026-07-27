@@ -1,1 +1,1 @@
-# web_application-
+# web_application-static eb application
